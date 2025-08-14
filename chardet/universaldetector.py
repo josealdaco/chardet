@@ -171,7 +171,7 @@ class UniversalDetector:
             return
 
         if not isinstance(byte_str, bytearray):
-            byte_str = bytearray(byte_str)
+            byte_str = bytearray(byte_str, encoding="utf-8")
 
         # First check for known BOMs, since these are guaranteed to be correct
         if not self._got_data:
